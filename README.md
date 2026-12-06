@@ -81,3 +81,7 @@ npm run test:browser
 9. 审核 Preview 后再合并与绑定生产域名；部署后重复第 6–8 项，并保留上一部署作为回滚点。
 
 参考：[Next.js Proxy](https://nextjs.org/docs/app/getting-started/proxy)、[静态参数预渲染](https://nextjs.org/docs/app/api-reference/functions/generate-static-params)、[Fumadocs 静态搜索](https://www.fumadocs.dev/docs/headless/search/orama)。
+
+## 跨语言 hydration 回归
+
+目录中的中文标题显式使用 `zh-CN` 排序，避免 Node 的 en-US 默认语言与中文浏览器产生不同 DOM 顺序。启动生产服务后执行 `VERIFY_URL=http://localhost:3100 npm run test:hydration`；私有测试服务使用临时凭据 `verify:local-only`，同时设置 `VERIFY_PRIVATE=true`。该检查在 en-US 与 zh-CN 两个独立浏览器上下文中断言零页面异常。

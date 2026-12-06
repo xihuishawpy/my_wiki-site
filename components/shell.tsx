@@ -41,7 +41,7 @@ function NavigationTree({
   return (
     <>
       {direct
-        .sort((a, b) => a.number.localeCompare(b.number) || a.title.localeCompare(b.title))
+        .sort((a, b) => a.number.localeCompare(b.number) || a.title.localeCompare(b.title, "zh-CN"))
         .map((n) => (
           <Link
             className={"nav-note " + (decodeURI(pathname) === decodeURI(n.url) ? "active" : "")}
