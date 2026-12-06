@@ -1,0 +1,291 @@
+/* Design tokens transcribed from the approved interactive visual specification. */
+html[data-theme-preset="folio"] {
+  --font-display: "Source Serif 4", "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
+  --font-body: "Source Sans 3", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --radius-pill: 3px;
+
+  --bg-canvas: #f7f4ee;
+  --bg-sidebar: #efeae0;
+  --bg-surface: #fbf9f5;
+  --bg-surface-hover: #e8e1d5;
+  --bg-tinted: #f0ebe1;
+  --border-subtle: #e1d9cb;
+  --border-strong: #c9bfb0;
+
+  --text-primary: #1f1c18;
+  --text-body: #332f29;
+  --text-muted: #696257;
+  --text-faint: #8e8679;
+
+  --accent: #9e3b2e;
+  --accent-soft: rgba(158, 59, 46, 0.1);
+  --accent-border: rgba(158, 59, 46, 0.28);
+  --accent-secondary: #3f6254;
+  --accent-secondary-soft: rgba(63, 98, 84, 0.11);
+
+  --shadow-popover: 0 12px 30px rgba(31, 28, 24, 0.12), 0 2px 6px rgba(31, 28, 24, 0.06);
+  --shadow-modal: 0 24px 60px rgba(31, 28, 24, 0.22);
+  --code-bg: #efeae0;
+}
+
+html[data-theme-preset="folio"][data-site-mode="private"] {
+  --accent: #2e4a62;
+  --accent-soft: rgba(46, 74, 98, 0.11);
+  --accent-border: rgba(46, 74, 98, 0.3);
+}
+
+html[data-theme-preset="folio"][data-theme="dark"] {
+  --bg-canvas: #141210;
+  --bg-sidebar: #1b1815;
+  --bg-surface: rgba(255, 248, 236, 0.035);
+  --bg-surface-hover: rgba(255, 248, 236, 0.07);
+  --bg-tinted: rgba(255, 246, 232, 0.045);
+  --border-subtle: rgba(255, 244, 228, 0.09);
+  --border-strong: rgba(255, 244, 228, 0.16);
+
+  --text-primary: #eee8de;
+  --text-body: #d4cdc2;
+  --text-muted: #9b9286;
+  --text-faint: #736b61;
+
+  --accent: #d97762;
+  --accent-soft: rgba(217, 119, 98, 0.14);
+  --accent-border: rgba(217, 119, 98, 0.34);
+  --accent-secondary: #7fa896;
+  --accent-secondary-soft: rgba(127, 168, 150, 0.14);
+
+  --shadow-popover: 0 16px 40px rgba(0, 0, 0, 0.55);
+  --shadow-modal: 0 28px 72px rgba(0, 0, 0, 0.72);
+  --code-bg: #1c1916;
+}
+
+html[data-theme-preset="folio"][data-theme="dark"][data-site-mode="private"] {
+  --accent: #7da4c4;
+  --accent-soft: rgba(125, 164, 196, 0.14);
+  --accent-border: rgba(125, 164, 196, 0.34);
+}
+
+/* ---- PROPOSAL 2: 瑞士索引 (SWISS GRID WORKBENCH) ---- */
+html[data-theme-preset="swiss"] {
+  --font-display: "Archivo", "PingFang SC", "Noto Sans SC", sans-serif;
+  --font-body: "Archivo", "PingFang SC", "Noto Sans SC", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius-sm: 0px;
+  --radius-md: 2px;
+  --radius-lg: 4px;
+  --radius-pill: 2px;
+
+  --bg-canvas: #ffffff;
+  --bg-sidebar: #f3f4f6;
+  --bg-surface: #f8f9fa;
+  --bg-surface-hover: #eaedf1;
+  --bg-tinted: #f3f5f8;
+  --border-subtle: #dcdfe5;
+  --border-strong: #bcc2cc;
+
+  --text-primary: #101216;
+  --text-body: #272b33;
+  --text-muted: #5b6270;
+  --text-faint: #848c9c;
+
+  --accent: #1d4ed8;
+  --accent-soft: rgba(29, 78, 216, 0.08);
+  --accent-border: rgba(29, 78, 216, 0.28);
+  --accent-secondary: #0f766e;
+  --accent-secondary-soft: rgba(15, 118, 110, 0.09);
+
+  --shadow-popover: 0 10px 26px rgba(16, 18, 22, 0.11);
+  --shadow-modal: 0 22px 54px rgba(16, 18, 22, 0.22);
+  --code-bg: #f3f4f6;
+}
+
+html[data-theme-preset="swiss"][data-site-mode="private"] {
+  --accent: #b45309;
+  --accent-soft: rgba(180, 83, 9, 0.09);
+  --accent-border: rgba(180, 83, 9, 0.3);
+}
+
+html[data-theme-preset="swiss"][data-theme="dark"] {
+  --bg-canvas: #0a0b0e;
+  --bg-sidebar: #101217;
+  --bg-surface: rgba(255, 255, 255, 0.03);
+  --bg-surface-hover: rgba(255, 255, 255, 0.065);
+  --bg-tinted: rgba(255, 255, 255, 0.04);
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.17);
+
+  --text-primary: #eef0f4;
+  --text-body: #cfd4dd;
+  --text-muted: #8b93a3;
+  --text-faint: #646c7a;
+
+  --accent: #60a5fa;
+  --accent-soft: rgba(96, 165, 250, 0.13);
+  --accent-border: rgba(96, 165, 250, 0.34);
+  --accent-secondary: #2dd4bf;
+  --accent-secondary-soft: rgba(45, 212, 191, 0.12);
+
+  --shadow-popover: 0 14px 36px rgba(0, 0, 0, 0.65);
+  --shadow-modal: 0 28px 70px rgba(0, 0, 0, 0.78);
+  --code-bg: #12151c;
+}
+
+html[data-theme-preset="swiss"][data-theme="dark"][data-site-mode="private"] {
+  --accent: #f59e0b;
+  --accent-soft: rgba(245, 158, 11, 0.13);
+  --accent-border: rgba(245, 158, 11, 0.34);
+}
+
+/* ---- PROPOSAL 3: 墨夜书匣 (NOCTURNE HARDCOVER) ---- */
+html[data-theme-preset="nocturne"] {
+  --font-display: "Bricolage Grotesque", "PingFang SC", "Noto Sans SC", sans-serif;
+  --font-body: "Source Sans 3", "PingFang SC", "Noto Sans SC", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 8px;
+
+  --bg-canvas: #f4f5f7;
+  --bg-sidebar: #e9ecf0;
+  --bg-surface: #ffffff;
+  --bg-surface-hover: #eef0f4;
+  --bg-tinted: #ebeef3;
+  --border-subtle: #d8dde6;
+  --border-strong: #c0c7d4;
+
+  --text-primary: #161920;
+  --text-body: #2d323d;
+  --text-muted: #5d6473;
+  --text-faint: #8790a0;
+
+  --accent: #9a671a;
+  --accent-soft: rgba(154, 103, 26, 0.1);
+  --accent-border: rgba(154, 103, 26, 0.3);
+  --accent-secondary: #2e6b5e;
+  --accent-secondary-soft: rgba(46, 107, 94, 0.1);
+
+  --shadow-popover: 0 14px 34px rgba(22, 25, 32, 0.12), 0 2px 6px rgba(22, 25, 32, 0.06);
+  --shadow-modal: 0 26px 64px rgba(22, 25, 32, 0.24);
+  --code-bg: #ebedf2;
+}
+
+html[data-theme-preset="nocturne"][data-site-mode="private"] {
+  --accent: #256851;
+  --accent-soft: rgba(37, 104, 81, 0.1);
+  --accent-border: rgba(37, 104, 81, 0.3);
+}
+
+html[data-theme-preset="nocturne"][data-theme="dark"] {
+  --bg-canvas: #0e1013;
+  --bg-sidebar: #13161b;
+  --bg-surface: rgba(255, 255, 255, 0.036);
+  --bg-surface-hover: rgba(255, 255, 255, 0.068);
+  --bg-tinted: rgba(255, 255, 255, 0.048);
+  --border-subtle: rgba(255, 255, 255, 0.075);
+  --border-strong: rgba(255, 255, 255, 0.15);
+
+  --text-primary: #e8eaef;
+  --text-body: #c9ced8;
+  --text-muted: #8b93a2;
+  --text-faint: #646c7c;
+
+  --accent: #d8a24a;
+  --accent-soft: rgba(216, 162, 74, 0.13);
+  --accent-border: rgba(216, 162, 74, 0.34);
+  --accent-secondary: #6ea898;
+  --accent-secondary-soft: rgba(110, 168, 152, 0.13);
+
+  --shadow-popover: 0 18px 44px rgba(0, 0, 0, 0.62);
+  --shadow-modal: 0 32px 80px rgba(0, 0, 0, 0.78);
+  --code-bg: #151920;
+}
+
+html[data-theme-preset="nocturne"][data-theme="dark"][data-site-mode="private"] {
+  --accent: #56a88a;
+  --accent-soft: rgba(86, 168, 138, 0.14);
+  --accent-border: rgba(86, 168, 138, 0.34);
+}
+
+/* ---- PROPOSAL 4: 苔原花园 (BOTANICAL DIGITAL GARDEN) ---- */
+html[data-theme-preset="garden"] {
+  --font-display: "Literata", "Noto Serif SC", "Songti SC", Georgia, serif;
+  --font-body: "Atkinson Hyperlegible Next", "PingFang SC", "Noto Sans SC", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  --bg-canvas: #f6f7f2;
+  --bg-sidebar: #ecefe5;
+  --bg-surface: #fcfdf9;
+  --bg-surface-hover: #e4e9db;
+  --bg-tinted: #eef2e7;
+  --border-subtle: #d5ddd0;
+  --border-strong: #bac6b3;
+
+  --text-primary: #1a231c;
+  --text-body: #2d382f;
+  --text-muted: #58675b;
+  --text-faint: #7d8d80;
+
+  --accent: #235d43;
+  --accent-soft: rgba(35, 93, 67, 0.1);
+  --accent-border: rgba(35, 93, 67, 0.28);
+  --accent-secondary: #b45a3c;
+  --accent-secondary-soft: rgba(180, 90, 60, 0.11);
+
+  --shadow-popover: 0 14px 32px rgba(26, 35, 28, 0.11), 0 2px 6px rgba(26, 35, 28, 0.05);
+  --shadow-modal: 0 24px 60px rgba(26, 35, 28, 0.22);
+  --code-bg: #ebefe3;
+}
+
+html[data-theme-preset="garden"][data-site-mode="private"] {
+  --accent: #b45a3c;
+  --accent-soft: rgba(180, 90, 60, 0.11);
+  --accent-border: rgba(180, 90, 60, 0.3);
+  --accent-secondary: #235d43;
+  --accent-secondary-soft: rgba(35, 93, 67, 0.1);
+}
+
+html[data-theme-preset="garden"][data-theme="dark"] {
+  --bg-canvas: #111613;
+  --bg-sidebar: #161d19;
+  --bg-surface: rgba(235, 245, 235, 0.036);
+  --bg-surface-hover: rgba(235, 245, 235, 0.072);
+  --bg-tinted: rgba(235, 245, 235, 0.05);
+  --border-subtle: rgba(226, 240, 228, 0.09);
+  --border-strong: rgba(226, 240, 228, 0.17);
+
+  --text-primary: #e7ede6;
+  --text-body: #cbd5cb;
+  --text-muted: #8f9e92;
+  --text-faint: #67776a;
+
+  --accent: #6ec498;
+  --accent-soft: rgba(110, 196, 152, 0.13);
+  --accent-border: rgba(110, 196, 152, 0.32);
+  --accent-secondary: #e08b6c;
+  --accent-secondary-soft: rgba(224, 139, 108, 0.14);
+
+  --shadow-popover: 0 18px 42px rgba(0, 0, 0, 0.58);
+  --shadow-modal: 0 28px 70px rgba(0, 0, 0, 0.74);
+  --code-bg: #18201b;
+}
+
+html[data-theme-preset="garden"][data-theme="dark"][data-site-mode="private"] {
+  --accent: #e08b6c;
+  --accent-soft: rgba(224, 139, 108, 0.14);
+  --accent-border: rgba(224, 139, 108, 0.34);
+  --accent-secondary: #6ec498;
+  --accent-secondary-soft: rgba(110, 196, 152, 0.13);
+}
